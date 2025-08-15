@@ -1,0 +1,188 @@
+
+Siren_B.png
+size: 1856,1797
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 0, 0
+  size: 422, 462
+  orig: 422, 462
+  offset: 0, 0
+  index: -1
+02
+  rotate: false
+  xy: 1501, 11
+  size: 153, 263
+  orig: 153, 263
+  offset: 0, 0
+  index: -1
+03
+  rotate: false
+  xy: 424, 384
+  size: 78, 78
+  orig: 78, 78
+  offset: 0, 0
+  index: -1
+04
+  rotate: false
+  xy: 651, 1147
+  size: 159, 75
+  orig: 159, 75
+  offset: 0, 0
+  index: -1
+05
+  rotate: false
+  xy: 1558, 657
+  size: 273, 286
+  orig: 273, 286
+  offset: 0, 0
+  index: -1
+06
+  rotate: false
+  xy: 651, 1224
+  size: 151, 144
+  orig: 151, 144
+  offset: 0, 0
+  index: -1
+07
+  rotate: false
+  xy: 829, 853
+  size: 384, 515
+  orig: 384, 515
+  offset: 0, 0
+  index: -1
+08
+  rotate: false
+  xy: 1554, 366
+  size: 126, 123
+  orig: 126, 123
+  offset: 0, 0
+  index: -1
+09
+  rotate: false
+  xy: 1753, 1355
+  size: 63, 80
+  orig: 63, 80
+  offset: 0, 0
+  index: -1
+10
+  rotate: false
+  xy: 1631, 961
+  size: 112, 156
+  orig: 112, 156
+  offset: 0, 0
+  index: -1
+11
+  rotate: false
+  xy: 1558, 491
+  size: 234, 164
+  orig: 234, 164
+  offset: 0, 0
+  index: -1
+12
+  rotate: false
+  xy: 1165, 32
+  size: 334, 242
+  orig: 334, 242
+  offset: 0, 0
+  index: -1
+13
+  rotate: false
+  xy: 1215, 857
+  size: 234, 511
+  orig: 234, 511
+  offset: 0, 0
+  index: -1
+14
+  rotate: false
+  xy: 1383, 1437
+  size: 473, 360
+  orig: 473, 360
+  offset: 0, 0
+  index: -1
+15
+  rotate: false
+  xy: 0, 464
+  size: 553, 654
+  orig: 553, 654
+  offset: 0, 0
+  index: -1
+16
+  rotate: false
+  xy: 424, 3
+  size: 88, 49
+  orig: 88, 49
+  offset: 0, 0
+  index: -1
+17
+  rotate: false
+  xy: 651, 1370
+  size: 730, 427
+  orig: 730, 427
+  offset: 0, 0
+  index: -1
+18
+  rotate: false
+  xy: 829, 399
+  size: 358, 452
+  orig: 358, 452
+  offset: 0, 0
+  index: -1
+19
+  rotate: false
+  xy: 424, 54
+  size: 473, 298
+  orig: 473, 298
+  offset: 0, 0
+  index: -1
+20
+  rotate: false
+  xy: 555, 354
+  size: 272, 764
+  orig: 272, 764
+  offset: 0, 0
+  index: -1
+21
+  rotate: false
+  xy: 1631, 1119
+  size: 120, 316
+  orig: 120, 316
+  offset: 0, 0
+  index: -1
+22
+  rotate: false
+  xy: 1451, 945
+  size: 178, 490
+  orig: 178, 490
+  offset: 0, 0
+  index: -1
+23
+  rotate: false
+  xy: 0, 1120
+  size: 649, 677
+  orig: 649, 677
+  offset: 0, 0
+  index: -1
+24
+  rotate: false
+  xy: 1189, 276
+  size: 363, 285
+  orig: 363, 285
+  offset: 0, 0
+  index: -1
+25
+  rotate: false
+  xy: 1189, 563
+  size: 367, 288
+  orig: 367, 288
+  offset: 0, 0
+  index: -1
+26
+  rotate: false
+  xy: 899, 8
+  size: 264, 389
+  orig: 264, 389
+  offset: 0, 0
+  index: -1

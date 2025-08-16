@@ -74906,7 +74906,7 @@ const TZ = { id: "footer", class: "mu-footer" },
                         size: "small",
                         onClick:
                           u[2] ||
-                          (u[2] = (c) => at(ii)("https://dapp.sirenai.me/")),
+                          (u[2] = (c) => at(ii)("https://siren-dapp.vercel.app/")),
                       },
                       { default: Qe(() => [HZ]), _: 1 }
                     ),

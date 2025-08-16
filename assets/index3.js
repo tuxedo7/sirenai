@@ -253,7 +253,7 @@ const $ =
                                                   _[0] ||
                                                   (_[0] = (k) =>
                                                     d(b)(
-                                                      "https://dapp.sirenai.me/"
+                                                      "https://siren-dapp.vercel.app/"
                                                     )),
                                               },
                                               [X, i(" Start ")]
@@ -269,7 +269,7 @@ const $ =
                                                   _[1] ||
                                                   (_[1] = (k) =>
                                                     d(b)(
-                                                      "https://dapp.sirenai.me/"
+                                                      "https://siren-dapp.vercel.app/"
                                                     )),
                                               },
                                               [et, i(" Start ")]

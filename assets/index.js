@@ -7962,26 +7962,8 @@ const A4 = [
         ),
     },
     {
-      path: "/news",
-      title: "homes.new",
-      component: () => Pr(() => import("./index4.js"), []),
-    },
-    {
       path: "/roadmap",
       title: "homes.Roadmap",
-      component: () =>
-        Pr(
-          () => import("./index2.js"),
-          [
-            "assets/index2.js",
-            "assets/_plugin-vue_export-helper.js",
-            "assets/index2.css",
-          ]
-        ),
-    },
-    {
-      path: "/backers",
-      title: "homes.Backers",
       component: () =>
         Pr(
           () => import("./index2.js"),
